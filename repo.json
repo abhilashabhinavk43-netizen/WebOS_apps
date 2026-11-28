@@ -4,34 +4,18 @@
       "id": "com.github.abhilashabhinavk43-netizen.shell",
       "title": "Shell",
       "version": "0.0.13",
-      "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/icons/shell.png",
-      "ipkUrl": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/ipk/com.github.abhilashabhinavk43-netizen.shell_0.0.13_all.ipk",
-      "ipkHash": "SHA256_OF_SHELL_IPK",
+      "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/Shell/shell.png",
+      "ipkUrl": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/Shell/com.github.abhilashabhinavk43-netizen.shell_0.0.13_all.ipk",
+      "ipkHash": "PASTE_64_CHAR_SHA256_HASH_HERE",
       "manifest": {
         "id": "com.github.abhilashabhinavk43-netizen.shell",
         "version": "0.0.13",
         "type": "web",
         "title": "Shell",
-        "appDescription": "Interactive root shell terminal for LG webOS TVs",
-        "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/icons/shell.png",
-        "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps"
-      }
-    },
-    {
-      "id": "com.github.abhilashabhinavk43netizen.anotherapp",
-      "title": "Another App",
-      "version": "1.0.0",
-      "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/icons/another-app.png",
-      "ipkUrl": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/ipk/com.github.abhilashabhinavk43netizen.anotherapp_1.0.0_all.ipk",
-      "ipkHash": "SHA256_OF_ANOTHER_IPK",
-      "manifest": {
-        "id": "com.github.abhilashabhinavk43netizen.anotherapp",
-        "version": "1.0.0",
-        "type": "web",
-        "title": "Another App",
-        "appDescription": "Description of your next webOS app",
-        "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/icons/another-app.png",
-        "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps"
+        "appDescription": "Interactive terminal emulator for rooted LG webOS TVs with custom service support.",
+        "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/Shell/shell.png",
+        "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
+        "rootRequired": true
       }
     }
   ]
