@@ -1,0 +1,30 @@
+{
+  "packages": [
+    {
+      "id": "com.file.manager.webos",
+      "title": "webOS File Manager",
+      "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
+      "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
+      "rootRequired": true,
+      "screenshots": [
+        "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/1.png",
+        "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/2.png",
+        "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/3.png",
+        "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/4.png",
+        "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/5.png"
+      ],
+      "manifest": {
+        "id": "com.file.manager.webos",
+        "version": "0.1.1",
+        "type": "web",
+        "title": "webOS File Manager",
+        "appDescription": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs.",
+        "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
+        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps/releases/download/<your-release-tag>/com.file.manager.webos_0.1.1_all.ipk",
+        "ipkHash": {
+          "sha256": "<paste_your_sha256_hash_here>"
+        }
+      }
+    }
+  ]
+}
