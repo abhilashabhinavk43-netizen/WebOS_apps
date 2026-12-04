@@ -5,7 +5,9 @@
       "title": "webOS File Manager",
       "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
       "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
-      "rootRequired": true,
+      "homepage": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
+      "root": true,
+      "description": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs.",
       "screenshots": [
         "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/1.png",
         "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/2.png",
