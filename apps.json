@@ -1,15 +1,27 @@
 {
-  "id": "com.file.manager.webos",
-  "version": "0.1.1",
-  "type": "web",
-  "title": "WebOS File Manager",
-  "appDescription": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs. Open the GitHub Project Page for screenshots and the startup troubleshooting guide.",
-  "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
-  "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
-  "rootRequired": true,
-  "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps/releases/download/filemanager-v0.1.1/com.file.manager.webos_0.1.1_all.ipk",
-  "ipkSize": 3180220,
-  "ipkHash": {
-    "sha256": "75ec5d97e5571a676deb5077a32fdc5180c7c63876b7da63c6134998e3b93e76"
-  }
+  "packages": [
+    {
+      "id": "com.file.manager.webos",
+      "title": "WebOS File Manager",
+      "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
+      "shortDescription": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server & IPK installer for rooted webOS TVs.",
+      "pool": "main",
+      "manifestUrl": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/manifest.json",
+      "manifest": {
+        "id": "com.file.manager.webos",
+        "version": "0.1.1",
+        "type": "web",
+        "title": "webOS File Manager",
+        "appDescription": "Read me first for fixing error, preview images (see GitHub page), and functions.\n\nFIXING APP IS NOT LOADING ERROR:\n1. Restart the TV by going to Homebrew Channel -> Settings -> System reboot.\n2. After the TV reboots, open Homebrew Channel and wait until it fully loads.\n3. Go to Settings, turn OFF failsafe mode (otherwise you cannot get full access and can only write to /tmp in RAM), and turn Telnet ON if it is not turned on.\n4. Open webOS File Manager. After it shows the next screen past the splash logo, press the Back key on your remote and fully close webOS File Manager by clicking the dustbin icon.\n5. Reopen webOS File Manager and wait—this clears temporary caches so the app loads normally.\n\nFUNCTIONS:\nSidebar navigation with File Manager, Terminal, HTML Viewer, Media Player, Image Viewer, Text Editor, and HTTP Server. You can also install apps by clicking an IPK file, opening a Cydia/Zebra-style installer UI.\n\nWARNING:\nOnly works on fully rooted webOS devices. Do not have the Developer Mode app installed. Never overwrite system partitions or delete system folders like /bin—doing so will brick your TV. Not responsible for any damages.",
+        "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
+        "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps/releases/download/filemanager-v0.1.1/com.file.manager.webos_0.1.1_all.ipk",
+        "ipkSize": 3180220,
+        "ipkHash": {
+          "sha256": "75ec5d97e5571a676deb5077a32fdc5180c7c63876b7da63c6134998e3b93e76"
+        }
+      }
+    }
+  ]
 }
