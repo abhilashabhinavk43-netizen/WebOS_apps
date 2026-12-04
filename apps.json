@@ -2,12 +2,11 @@
   "packages": [
     {
       "id": "com.file.manager.webos",
-      "title": "webOS File Manager",
+      "title": "WebOS File Manager",
       "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
-      "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
-      "homepage": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
-      "root": true,
-      "description": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs.",
+      "shortDescription": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs.",
+      "pool": "main",
+      "manifestUrl": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/manifest.json",
       "screenshots": [
         "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/1.png",
         "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/2.png",
@@ -22,11 +21,22 @@
         "title": "webOS File Manager",
         "appDescription": "File manager, terminal, media player, image viewer, HTML viewer, text editor, HTTP server, and IPK installer for rooted webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS_apps/main/WebOS-File-Manager/icon.png",
+        "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps",
+        "rootRequired": true,
         "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS_apps/releases/download/filemanager-v0.1.1/com.file.manager.webos_0.1.1_all.ipk",
+        "ipkSize": 3180220,
         "ipkHash": {
           "sha256": "75ec5d97e5571a676deb5077a32fdc5180c7c63876b7da63c6134998e3b93e76"
         }
       }
     }
-  ]
+  ],
+  "paging": {
+    "count": 1,
+    "itemsTotal": 1,
+    "maxPage": 1,
+    "nextUrl": null,
+    "page": 1,
+    "prevUrl": null
+  }
 }
