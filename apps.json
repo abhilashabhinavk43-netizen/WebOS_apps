@@ -21,7 +21,7 @@
         "id": "com.file.manager.webos",
         "version": "1.0.0",
         "type": "web",
-        "title": "webOS File Manager",
+        "title": "WebOS File Manager",
         "appDescription": "File Manager, Terminal, Media Player, HTML Viewer & IPK installer for rooted webOS TVs.",
         "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS-File-Manager/main/assets/icon.png",
         "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager",
