@@ -26,7 +26,7 @@
         "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS-File-Manager/main/screenshots/icon.png",
         "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager/releases/download/v1.0.0/com.file.manager.webos_1.0.0_all.ipk"
+        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager/releases/download/version%3D1.0.0/com.file.manager.webos_1.0.0_all.ipk"
       }
     }
   ]
