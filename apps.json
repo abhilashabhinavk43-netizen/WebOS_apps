@@ -1,4 +1,10 @@
 {
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
   "packages": [
     {
       "id": "com.file.manager.webos",
@@ -22,11 +28,15 @@
         "version": "1.0.0",
         "type": "web",
         "title": "WebOS File Manager",
-        "appDescription": "File Manager, Terminal, Media Player, HTML Viewer & IPK installer for rooted webOS TVs.",
+        "appDescription": "File manager and terminal for rooted LG webOS TVs — browse files, compress archives, and install IPKs.",
         "iconUri": "https://raw.githubusercontent.com/abhilashabhinavk43-netizen/WebOS-File-Manager/main/screenshots/icon.png",
         "sourceUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager/releases/download/version%3D1.0.0/com.file.manager.webos_1.0.0_all.ipk"
+        "ipkUrl": "https://github.com/abhilashabhinavk43-netizen/WebOS-File-Manager/releases/download/version%3D1.0.0/com.file.manager.webos_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "541871a1e191401138c047b33dfd7fe6ada6bd162f95ba65999c05a7940ed14f"
+        },
+        "ipkSize": 5341302
       }
     }
   ]
